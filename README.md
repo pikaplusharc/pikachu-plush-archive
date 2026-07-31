@@ -1,7 +1,3 @@
-# Pikachu Plush Archive
-
-피카츄 인형을 이미지 중심으로 기록하고 검색하는 아카이브입니다. 이 프로젝트는 Vercel에서 바로 인식할 수 있는 표준 Next.js 앱이며, 전체 좋아요 수는 Neon Postgres에 저장됩니다.
-
 ## 로컬에서 실행하기
 
 필요한 환경:
@@ -21,8 +17,6 @@ npm run dev
 ```env
 DATABASE_URL=postgresql://USER:PASSWORD@HOST/DATABASE?sslmode=require
 ```
-
-브라우저에서 `http://localhost:3000`을 열면 됩니다. 좋아요 테이블은 `/api/likes`가 처음 호출될 때 자동으로 생성됩니다.
 
 ## Vercel에 배포하기
 
